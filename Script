@@ -1,0 +1,12 @@
+function sendMessage() {
+    alert("✅ Thank you! Your message has been sent successfully.");
+    return false;
+}
+
+window.onload = function () {
+    alert("☕ Welcome to Coffee Cafey!");
+};
+
+function reserveTable() {
+    alert("🎉 Your table has been reserved successfully!");
+}
